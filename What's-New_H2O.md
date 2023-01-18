@@ -1,6 +1,6 @@
 | MT_CKD_H2O Version | Release Date | Notes |
 | :--- | :--- | :--- |
-| 4.1.1 | January 2023 | <ul><li>Minor changes to 4.1.</li></ul>|
+| 4.1.1 | January 2023 | <ul><li>Minor changes to 4.1. Supporting information found [here](https://github.com/AER-RC/MT_CKD_H2O/wiki/Supporting-Information#411-release).</li></ul>|
 | 4.1 | December 2022 | <ul><li>Revised foreign H2O continuum in Far-IR to adjust for MT_CKD_3.5 changes to self.</li></ul> |
 | 4.0.1 | November 2022 | <ul><li>Added changes to handle negative frequencies for water vapor.</li></ul> |
 | v4.0 | October 2022 | <ul><li>The water vapor continuum code has been restructured for its inclusion in HITRAN and put in separate module. The absorption coefficients are now in an external (netCDF) file and the code contains only simple scaling and interpolation operations. The full continuum code (contnm.f90) has been modified to call the new water vapor continuum code (K.E. Cady-Pereira, E. Mlawer).</li></ul> |
