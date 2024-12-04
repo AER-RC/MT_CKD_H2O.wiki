@@ -1,6 +1,10 @@
+# Software Reference
+
+MT_CKD_H2O. (2003). Mlawer-Tobin_Clough-Kneizyzs-Davies Water Vapor Continuum Model. Developed by E.J. Mlawer, S.A. Clough, and K.E. Cady-Pereira [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Retrieved from https://github.com/AER-RC/MT_CKD_H2O
+
 # Principal Reference for MT_CKD Continuum Model
 
-* Mlawer, E. J., V. H. Payne, J.-L. Moncet, J. S. Delamere, M. J. Alvarado and D. D. Tobin, Development and recent evaluation of the MT_CKD model of continuum absorption, _Phil. Trans. Roy. Soc. A_, 370, 1-37, doi:10.1098:rsta.2011.0295, 2012.
+Mlawer, E. J., V. H. Payne, J.-L. Moncet, J. S. Delamere, M. J. Alvarado and D. D. Tobin, Development and recent evaluation of the MT_CKD model of continuum absorption, _Phil. Trans. Roy. Soc. A_, 370, 1-37, doi:10.1098:rsta.2011.0295, 2012.
 
 #  MT_CKD Water Vapor Continuum Model
 
